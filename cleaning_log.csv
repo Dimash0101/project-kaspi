@@ -1,0 +1,10 @@
+step,rows,reason
+raw rows collected,8000,"Google Play kz.kaspi.mobile (country=kz, lang=ru)"
+masked PII tokens in raw texts,7750,"privacy, collect_data.py"
+duplicate record_id removed,0,same review collected twice
+rows with bad date/rating removed,0,cannot be analysed
+older rows outside 365-day window removed,1937,align dataset to exact 365-day window 2025-12-18 - 2026-12-17
+missing app_version set to unknown,1003,keep rows instead of dropping
+unanswered reviews kept (is_replied=0),47,target signal for H0-1
+reply time < 0 set to missing,433,user edited review after support reply
+wait_minutes above 99th pct (kept),56,> 1368.3 min; genuine delayed public replies kept
